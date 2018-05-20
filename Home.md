@@ -15,7 +15,7 @@ Keras 1.2.2
 
 **NOTE:**I advise better to go with Anaconda navigator which will provide you 1000+ datascience packages.
 
-**IDE: **
+**IDE:**
 Atom(best for me)
 Jupyter
 
