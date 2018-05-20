@@ -1,9 +1,9 @@
 **Python for Data science #sentiment analyse using tensorflow#CNN#NLP#BOW**
 
-****Motivation: ****
+****Motivation:****
     This project focuss on a bit research towards machine learning concepts.The best businesses understand sentiment of their customers – what people are saying, how they’re saying it, and what they mean. Sentiment Analysis is the domain of understanding these emotions with software, and it’s a must-understand for developers and business leaders in a modern workplace. As with many other fields, advances in Deep Learning have brought Sentiment Analysis into the foreground of cutting-edge algorithms. Today we use natural language processing, statistics, and text analysis to extract, and identify the sentiment of text into positive, negative, or neutral categories. I will be keeping track of my explorations and observations in this README for anyone else who wants to explore# ML-CNN-NLP-SentimentAnalyse
 
-**Requirements: **
+**Requirements:**
 Python 3.4.3
 Numpy 1.12.0
 Matplotlib 1.4.3
@@ -19,7 +19,7 @@ Keras 1.2.2
 Atom(best for me)
 Jupyter
 
-**Dataset & Preprocessing: **
+**Dataset & Preprocessing:**
 Currently the only supported dataset is the one provided by the Bag of Words Meets Bags .
 
 **Training the network:**
